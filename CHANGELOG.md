@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.20.0](https://github.com/CloudNationHQ/az-cn-go-validor/compare/v1.19.0...v1.20.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** bump github.com/klauspost/compress from 1.16.5 to 1.18.7 ([#132](https://github.com/CloudNationHQ/az-cn-go-validor/issues/132)) ([726dac8](https://github.com/CloudNationHQ/az-cn-go-validor/commit/726dac85090323f5e0a90b744ba4aaef3b05d6bf))
+* **deps:** bump golang.org/x/crypto from 0.45.0 to 0.52.0 ([#128](https://github.com/CloudNationHQ/az-cn-go-validor/issues/128)) ([fb33492](https://github.com/CloudNationHQ/az-cn-go-validor/commit/fb33492fd88b75e675856ab336ce3372209f5f40))
+
 ## [1.19.0](https://github.com/CloudNationHQ/az-cn-go-validor/compare/v1.18.0...v1.19.0) (2026-05-03)
 
 
