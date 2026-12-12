@@ -30,6 +30,18 @@ Automate testing across teams and large codebases.
 
 See the [examples/](examples/) directory for sample Terraform modules and test configurations.
 
+## Command
+
+`cmd/validor` runs the same tests as a command, so a module repository needs no Go test module of its own. Run it from the module root:
+
+```bash
+go run github.com/cloudnationhq/az-cn-go-validor/cmd/validor@latest -example default
+```
+
+`-mode` picks which examples run: `single` (default, the examples in `-example`), `parallel`, `sequential` or `local` (all examples). The command takes the same flags as the library, and `-examples-path` defaults to `examples`. The usual `-test.*` flags work too; `-test.timeout` defaults to `60m` and output is verbose. Pin a version instead of `latest` in CI.
+
+These tests deploy real resources into the subscription you are signed in to.
+
 ## Testing
 
 Run all tests (requires Terraform):
