@@ -8,7 +8,7 @@ Guidelines for Claude Code to work effectively on this Terraform module testing 
 
 - **Go Version**: 1.24.2
 - **Test Framework**: Standard library + gruntwork-io/terratest
-- **Architecture**: Flat single-package library, plus the `cmd/validor` command (no internal/)
+- **Architecture**: Flat single-package library, plus `runner/` for module repositories (no internal/ or cmd/)
 - **Coding Style**: Idiomatic Go with functional options pattern
 
 ## Key Patterns & Conventions
@@ -57,7 +57,7 @@ registry.go        → Terraform Registry API client
 validor.go         → Main test framework & options
 runner.go          → Test runner wrapper
 utils.go           → Helpers (BoolToStr, redError)
-cmd/validor/       → Command that runs the tests without a Go test module
+runner/            → Runner for module repos; deploy tests behind the validor_runner build tag
 *_test.go          → Test files
 ```
 

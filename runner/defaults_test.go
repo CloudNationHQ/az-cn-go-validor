@@ -1,4 +1,6 @@
-package main
+//go:build !validor_runner
+
+package runner
 
 import (
 	"flag"
