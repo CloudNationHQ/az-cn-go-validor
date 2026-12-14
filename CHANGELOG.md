@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.21.0](https://github.com/CloudNationHQ/az-cn-go-validor/compare/v1.20.0...v1.21.0) (2026-12-14)
+
+
+### Features
+
+* add go test runner for module repositories ([#134](https://github.com/CloudNationHQ/az-cn-go-validor/issues/134)) ([e2b0143](https://github.com/CloudNationHQ/az-cn-go-validor/commit/e2b0143962056c004159055791a02fb6f1fca7f7))
+
+
+### Bug Fixes
+
+* **deps:** bump Go dependencies and pin workflow actions ([#138](https://github.com/CloudNationHQ/az-cn-go-validor/issues/138)) ([6d94363](https://github.com/CloudNationHQ/az-cn-go-validor/commit/6d9436366be7966e6245a67807c45b76e712b210))
+
 ## [1.20.0](https://github.com/CloudNationHQ/az-cn-go-validor/compare/v1.19.0...v1.20.0) (2026-12-10)
 
 
