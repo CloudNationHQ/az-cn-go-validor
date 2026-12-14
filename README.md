@@ -30,6 +30,22 @@ Automate testing across teams and large codebases.
 
 See the [examples/](examples/) directory for sample Terraform modules and test configurations.
 
+## Runner
+
+`runner/` lets a module repository run validor without a Go test module of its own. Download a validor version and build its runner with `go test`, then run the result from the module root:
+
+```bash
+dir=$(go mod download -json github.com/cloudnationhq/az-cn-go-validor@v1.21.0 | jq -r .Dir)
+go test -C "$dir/runner" -tags validor_runner -c -o validor.test .
+./validor.test -example default
+```
+
+`-mode` picks which examples run: `single` (default, the examples in `-example`), `parallel`, `sequential` or `local` (all examples). The runner takes the same flags as the library, and `-examples-path` defaults to `examples`. The usual `-test.*` flags work too; `-test.timeout` defaults to `60m` and output is verbose.
+
+The runner tests need the `validor_runner` build tag, so `go test ./...` in this repository only runs unit tests and never deploys.
+
+These tests deploy real resources into the subscription you are signed in to.
+
 ## Testing
 
 Run all tests (requires Terraform):
